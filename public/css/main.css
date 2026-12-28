@@ -1,0 +1,1281 @@
+/**** colors ****/
+* {
+  --primary-color:#72B944;
+  --secondary-color: #262626;
+  --text-color: #717d7d;
+}
+
+
+
+/**** typeography ****/
+
+* {
+  font-family: 'Red Hat Display' , sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 76px;
+  width: 81%;
+  font-weight: 900;
+}
+
+
+h2 {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 0;
+  color: var(--secondary-color);
+}
+
+
+h3 {
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+
+h4 {
+  font-size: 35px;
+  font-weight: 800;
+  color: #fff;
+}
+
+h6 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+p {
+  font-size: 16px;
+  margin: 0;
+}
+
+
+
+
+/**** components ****/
+
+.property {
+  background-color: var(--primary-color);
+  padding: 26px 32px;
+  border-radius: 50px;
+  border: none;
+  color: #fff;
+  box-shadow: 0px 0px 3px -1px black,
+  0px 2px 9px -3px black;;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.property:hover {
+  color: var(--primary-color);
+  background-color: #F4FAF0;
+}
+
+span {
+  color: var(--primary-color);
+}
+
+strong {
+  color: var(--primary-color);
+}
+
+
+
+
+/** ham burger menu button **/
+
+.ham-burger {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  position: relative;
+  padding: 8px;
+  background-color: transparent;
+  border: none;
+}
+
+.burger-bar {
+  background-color: var(--secondary-color);
+  width: 70%;
+  height: 5px;
+  position: absolute;
+  border-radius: 29px;
+  bottom: 31px;
+}
+
+.bar-center {
+  top: 24px;
+}
+
+.bar-bottom {
+  top: 35px;
+}
+
+/** ham burger menu button **/
+
+
+
+
+
+
+/** hero components **/
+
+.title {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  border: none;
+}
+
+.arrow-btn {
+  border: none;
+  background:none;
+}
+
+
+.explore-btn {
+  padding: 12px 24px 12px 34px;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 50px;
+  font-size: 20px;
+  color: #fff;
+  box-shadow: 0px 0px 3px -1px black,
+  0px 2px 9px -3px black;
+  cursor: pointer;
+}
+
+.explore-btn:hover {
+  background-color: var(--secondary-color);
+  color: #fff;
+}
+
+/** hero components **/
+
+
+
+
+
+
+/** listing-btns **/
+
+.listing-btns {
+  display: flex;
+  justify-content: end;
+  gap: 16px;
+  margin-top: 54px;
+}
+
+.left-arrow > button,
+.right-arrow > button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #fff;
+  background-color: var(--secondary-color);
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.fa-chevron-left,
+.fa-chevron-right {
+  color: #fff;
+}
+
+
+.listing-arrow > button:hover {
+  background-color: #fff;
+  color: #fff;
+  border-radius: #fff;
+}
+
+.listing-btn > h2 {
+  font-size: 30px;
+}
+
+/** listing-btns **/
+
+
+
+
+
+
+/** most-rental-btn **/ 
+
+.most-rental-btn {
+  padding: 19px 32px;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  background-color: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0px 0px 3px -1px #ccc,
+  0px 2px 9px -3px #ccc;
+}
+
+.most-rental-btn:hover {
+  background-color: #ccc;
+  color: var(--secondary-color);
+}
+
+/** most-rental-btn **/ 
+
+
+
+
+
+
+
+/** discover btn **/
+
+.discover-btn {
+  padding: 19px 32px;
+  border: 1px solid #fff;
+  background-color: transparent;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition-property: transform;
+  box-shadow: 0px 0px 3px -1px #ccc,
+  0px 2px 9px -3px #ccc;
+}
+
+.discover-btn:hover {
+  background-color: #ccc;
+  color: var(--secondary-color);
+  transform: scale(1.04);
+}
+
+.perfect-place-btn {
+  padding: 19px 32px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 400;
+  border: none;
+  transition-property: transform;
+  transition-duration: .9s;
+  cursor: pointer;
+}
+
+.perfect-place-btn-2 {
+  padding: 19px 32px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 400;
+  border: none;
+  transition-property: transform;
+  transition-duration: .9s;
+  cursor: pointer;
+}
+
+
+
+.perfect-place-btn:hover {
+  border: 2px solid var(--secondary-color);
+  background-color: transparent;
+  color: #fff;
+  /* transform: scale(1.06); */
+}
+
+.perfect-place-btn-2:hover {
+  border: 2px solid var(--primary-color);
+  background-color: transparent;
+  color: #fff;
+}
+
+
+.renting-btn {
+  padding: 19px 32px;
+  background-color: #fff;
+  border-radius: 50px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.renting-btn:hover {
+  border: 2px solid var(--secondary-color);
+  background-color: transparent;
+  color: #fff;
+}
+
+.renting-btn-2 {
+  padding: 19px 32px;
+  background-color: #fff;
+  border-radius: 50px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.renting-btn-2:hover {
+  border: 2px solid var(--primary-color);
+  background-color: transparent;
+  color: #fff;
+}
+
+
+/** discover btn **/
+
+
+
+
+
+
+/*** links/ a ***/
+
+.bar-left-link {
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.bar-right-link {
+  color: #fff;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.bar-right-link:hover {
+  text-decoration: underline;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #14142b;
+}
+
+/*** links ***/
+
+
+
+
+
+/** search **/ 
+
+input {
+  width: 500px;
+  padding: 14px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.30);
+  outline: none;
+  height: 52px;
+  border: none;
+}
+
+::placeholder {
+  color: #fff;
+  font-size: 14px;
+}
+
+.search-btn {
+  padding: 14px 32px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #ccc;
+
+}
+
+/** search **/ 
+
+
+/**** components ****/
+
+
+
+
+
+/*** body ***/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(/public/assets/images/hero/pexels-earth-photart-2149767641-31876793.jpg);
+  background-repeat: no-repeat;
+  background-size: 50%;
+  background-position-x: right;
+  background-color: #F4FAF0;
+}
+
+/*** body ***/
+
+
+
+
+
+
+/*** top bar header ***/
+
+.top-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  padding: 25px;
+  background-color: var(--primary-color);
+}
+
+.top-header-bar-left {
+  display: flex;
+  gap: 30px;
+}
+
+.top-header-bar-right {
+  display: flex;
+  align-items: baseline;
+  gap: 50px;
+}
+
+
+.fa-phone,
+.fa-envelope {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #fff;
+}
+
+.social-media-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.fa-instagram,
+.fa-facebook,
+.fa-x-twitter,
+.fa-pinterest {
+  font-size: 20px;
+  color: #fff;
+}
+
+/*** top bar header ***/
+
+
+
+
+
+/**** header ****/
+
+header {
+  z-index: 1;
+  margin: 25px 76px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.right-nav-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+/**** header ****/
+
+
+
+
+
+/**** hero-section ****/
+
+#hero-section {
+  width: 50%;
+  background-color: #F4FAF0;
+  margin-bottom: 74px;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero-text-content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 69px;
+}
+
+.hero-text-content > h2{
+  font-size: 24px;
+  font-weight: 400;
+  color: #717d7d;
+  width: 80%;
+}
+
+.achievement-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px;
+  justify-content: center;
+}
+
+.achievement-text {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.achievement-text > h4 {
+  font-size: 35px;
+  font-weight: 800;
+  color: var(--secondary-color);
+  text-transform: capitalize;
+}
+
+.hero-card {
+  padding: 40px;
+  width: 810px;
+  border: 1px solid var(--primary-color);
+  background-color: #fff;
+  border-radius: 10px;
+  position: relative;
+  left: 10px;
+  margin-left: 57px;
+  margin-bottom: 64px;
+}
+
+.hero-card-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+
+.hero-img {
+  width: 55%;
+  height: auto;
+  object-fit: cover;
+}
+
+/**** hero-section ****/
+
+
+
+
+
+/**** listing-section ****/
+
+#listing-section {
+  background-color: var(--secondary-color);
+  padding: 59px 80px;
+  border-radius: 45px 45px 45px 45px;
+}
+
+.listing-cards {
+  display: flex;
+  overflow: hidden;
+
+}
+
+.listing-track {
+  display: flex;
+  position: relative;
+  gap: 21px;
+  transition-property: transform;
+  transition-duration: 0.4s;
+}
+
+.listing-header > h1 {
+  font-size: 64px;
+  margin-bottom: 78px;
+  color: #fff
+} 
+
+.listing-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: baseline;
+ flex-wrap: wrap;
+}
+
+.listing-btn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px;
+}
+
+.listing-btn > h2 {
+  font-size: 30px;
+  color: #fff;
+  font-weight: 400;
+}
+
+.view-btn {
+  border: none;
+  background: none;
+  color: #fff;
+  font-size: 20px;
+}
+
+
+.listing-card {
+  width: 461px;
+  border-radius: 20px;
+  background-size:cover ;
+  height: 576px;
+  display: flex;
+  align-items: end;
+  background-color: #F4FAF0;
+  padding: 0 28px 54px 44px;
+}
+
+
+.card-text-content {
+  width: 400px;
+}
+
+.locate-subtext {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.fa-location-dot {
+  color: #fff;
+  font-size: 20px;
+}
+
+.card-text-content > h4 {
+  font-size: 35px;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.locate-subtext > p {
+  color: #fff;
+  font-size: 18px;
+}
+
+.bottom-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bottom-text > h5 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.bottom-text > p {
+  color: #fff;
+}
+
+
+.listing-card > img {
+  width: 461px;
+  object-fit: cover;
+  height: 558px;
+  border-radius: 20px;
+  position: relative;
+  right: 43px;
+  top: 44px;
+}
+
+/**** listing-section ****/
+
+
+
+
+
+/**** most-rental-section ****/
+
+#most-rental {
+  padding: 92px ;
+  background-color: #fff;
+}
+
+.most-rental-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.content-header {
+  width: 60%;
+  text-align: center;
+}
+
+.content-header > h2 {
+  font-size: 55px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.content-header > p {
+  font-size: 24px;
+  line-height: 39.626px;
+  color: #717d7d;
+  margin-bottom: 56px;
+}
+
+
+/** most rental card **/
+
+.most-rental-card {
+  padding: 122px 88px 287px;
+  border-radius: 45px;
+  background-size: 1200px;
+  width: 1200px;
+  height: 448px;
+
+}
+
+.card-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  align-items: center;
+}
+.card-header {
+  width: 52%;
+}
+
+.card-header > h2 {
+  color: #fff;
+  font-size: 55px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+
+
+.card-header > p {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 400;
+  line-height: 25px;
+  margin-bottom: 40px;
+}
+
+/**** most-rental-section ****/
+
+
+
+
+
+/**** discover ownership section ****/
+
+#discover-ownership {
+  padding: 70px 77px 97px 83px;
+}
+
+.discover-content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.discover-text-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  width: 75%;
+}
+
+.discover-text-content > h2 {
+  font-size: 55px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.discover-text-content > p {
+  font-size: 24px;
+  color: #717d7d;
+  line-height: 39.626px;
+  margin-bottom: 56px;
+}
+
+
+/** discover card **/
+
+.discover-card {
+  padding: 93px 93px 140px;
+  width: 1200px;
+  background-size: 1200px;
+  height: 448px;
+  border-radius: 45px;
+}
+
+.discover-card-text {
+  width: 54%;
+}
+
+.discover-card-text > h2  {
+  font-size: 55px;
+  color: #fff;
+  letter-spacing: -1px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.discover-card-text > p {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 400;
+  line-height: 25px;
+  opacity: 0.6;
+  margin-bottom: 40px;
+}
+
+/**** discover ownership section ****/
+
+
+
+
+
+/**** perfect place ****/
+
+#perfect-place {
+  padding: 64px 83px;
+  background-color: #fff;
+}
+
+.place-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.place-text-content {
+  width: 45%;
+  margin-bottom: 20px;
+}
+
+.place-text-content > h2 {
+  font-size: 55px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.place-text-content > p {
+  font-size: 24px;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+
+
+/*** place-card-1 ***/
+
+.place-card-1 {
+  width: 624px;
+  background-color: #ccc;
+  border-radius: 20px;
+  height: 327px;
+}
+
+.place-img {
+  object-fit: cover;
+  width: 100%;
+  border-radius: 20px;
+  height: 327px;
+}
+
+/*** place-card-1 ***/
+
+
+
+
+
+/*** place-card-2 ***/
+
+.place-card-2 {
+  padding: 40px;
+  width: 626px;
+  height: 354px;
+  display: flex;
+  align-items: center;
+  background-color: var(--primary-color);
+  border-radius: 20px;
+}
+
+.place-card-content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 33px;
+  align-items: center;
+  
+}
+
+.place-card-text-content {
+  text-align: center;
+  width: 74%;
+}
+
+.place-card-text-content > h4 {
+  font-size: 35px;
+  color: #fff;
+}
+
+.place-card-text-content > p {
+  text-align: center;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.80);
+  line-height: 24px;
+}
+
+/*** place-card-2 ***/
+
+
+
+
+/*** place-card-3 ***/ 
+
+.place-card-3 {
+  padding: 40px;
+  width: 626px;
+  height: 354px;
+  display: flex;
+  align-items: center;
+  background-color: var(--secondary-color);
+  border-radius: 20px;
+}
+
+/**** perfect place ****/
+
+
+
+
+
+/**** perfect place ****/
+
+#renting-made-easy {
+  padding: 90px 80px 159px 80px;
+}
+
+.renting-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.renting-text-content {
+  text-align: center;
+  width: 75%;
+  margin-bottom: 76px;
+}
+
+.renting-text-content > h2 {
+  font-size: 55px;
+  font-weight: 800;
+  margin-bottom: 27px;
+}
+
+.renting-text-content > p {
+  font-size: 24px;
+  color: #717d7d;
+}
+
+
+
+/** renting-card **/ 
+
+.renting-card {
+  padding: 40px;
+  background-color: var(--primary-color);
+  width: 30%;
+  border-radius: 20px;
+  height: 441px;
+  display: flex;
+  align-items: center;
+}
+
+.renting-card-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.renting-card-text-content {
+  text-align: center;
+  margin-bottom: 33px;
+  width: 92%;
+}
+
+.renting-card-text-content > h4 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.renting-card-text-content > p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.80);
+}
+
+/** renting-card **/ 
+
+
+
+
+
+
+/** renting-card-2 **/ 
+
+.renting-card-2 {
+  width: 31%;
+  background-color: var(--secondary-color);
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.renting-card-content-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.renting-card-text-content-2 {
+  text-align: center;
+  margin-bottom: 33px;
+  width: 100%;
+}
+
+.renting-card-text-content-2 > h4 {
+  margin-bottom: 20px;
+}
+
+.renting-card-text-content-2 > p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.80);
+}
+
+/** renting-card-2 **/ 
+
+
+
+
+
+
+/** renting-card-3 **/ 
+
+.renting-card-3 {
+  padding: 40px;
+  background-color: var(--primary-color);
+  width: 404px;
+  height: auto;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.renting-card-content-3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.renting-card-text-content-3 {
+  text-align: center;
+  width: 90%;
+}
+
+.renting-card-text-content-3 > h4 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.renting-card-text-content-3 > p {
+  color: rgba(255, 255, 255, 0.80);
+}
+
+
+.renting-img {
+  width: 80%;
+}
+
+.renting-img-2 {
+  width: 70%;
+}
+
+/** renting-card-3 **/ 
+
+
+/**** perfect place ****/
+
+
+
+
+
+/**** search section ****/
+
+#search {
+  padding: 82px 120px ;
+  background-color: #fff;
+}
+
+
+/** search-card- **/ 
+
+.search-card {
+  padding: 84px 289px;
+  background-color: var(--primary-color);
+  border-radius: 30px;
+}
+
+.search-card-content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.search-card-text-content {
+ text-align: center;
+ width: 100%;
+}
+
+.search-card-text-content > h2 {
+  font-size: 45px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 27px;
+}
+
+.search-card-text-content > p {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 50px;
+}
+
+/** search-card- **/ 
+
+
+/**** search section ****/
+
+
+
+/**** footer ****/
+
+footer {
+  padding: 94px 25px;
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.main-footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.left-footer-content {
+  display: flex;
+  flex-direction: column;
+  width: 28%;
+}
+
+.right-footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 70%;
+}
+
+.footer-text-content {
+  width:75%;
+  margin-bottom: 65px;
+}
+
+.footer-about-us > p,
+.footer-advertisers > p,
+.footer-neighborhoods > p,
+.footer-rental-manager > p,
+.footer-marketplace > p {
+  color: var(--primary-color);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+
+.footer-about-us li,
+.footer-advertisers li,
+.footer-neighborhoods li,
+.footer-rental-manager li,
+.footer-marketplace li{
+  color: #fff;
+  list-style: none;
+  margin-bottom: 5px;
+}
+
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-contact > h6  {
+  color: #fff;
+}
+
+.footer-contact > p {
+  color: #fff;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center;
+}
+
+.fa-facebook-f,
+.fa-linkedin-in,
+.fa-twitter,
+.fa-square-pinterest {
+  color: var(--primary-color);
+}
+
+.footer-text-content > p {
+  font-size: 16px;
+  color: #fff
+}
+
+.footer-logo {
+  color: #fff;
+}
+
+
+
+
+
+
