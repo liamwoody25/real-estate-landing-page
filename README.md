@@ -23,7 +23,7 @@ I built this Real Estate Project which I got from Figma to help users search for
 
 + **Card Carousel**: I made the image cards interactive so when the users want to see the next image and the previous image they can using the arrow buttons. I also included a hover effect so when the users hover over the arrow buttons it changes colour.
 
-<!-- + **Hero Card** I built the filter card  -->
++ **Hero Card**: I built the filter card and added a dropdown menu so users can enter the type of house they are looking for, I also included the price so they can enter how much they choose to pay, i also included the current location so they can enter where they wan their house to be and the last thing I included in the filter is the find more button which I made interactive using the hover affect again which also changes the colour from a green background to a lighter green background
 
 + **Section Buttons**: I wanted to make the section buttons interactive so I added a hover effect to them so when users hover over each button it changes colour from green to a transparent background along with borders.
 
