@@ -2,6 +2,10 @@ const imageTrack = document.querySelector('.listing-track')
 const imageCarousel = document.querySelector('.listing-cards')
 const nextBtn = document.querySelector('.right-arrow');
 const previousBtn = document.querySelector('.left-arrow')
+const burgerToggle = document.querySelector('.ham-burger')
+
+
+
 
 
 // this function is to make the cards slide forward
@@ -24,4 +28,10 @@ nextBtn.addEventListener('click', function(){
 // this event listner listens for the left arrow button when it is being clicked on 
 previousBtn.addEventListener('click', function(){
   moveToLastImage()
+})
+
+burgerToggle.addEventListener('click', function(){
+  if (burgerToggle.classList.toggle('active')){
+    
+  }
 })

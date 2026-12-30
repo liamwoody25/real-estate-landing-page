@@ -104,6 +104,23 @@ strong {
   position: absolute;
   border-radius: 29px;
   bottom: 31px;
+  transition-property: transform;
+  transition-duration: .9s;
+  transform: translate(13%, 50%);
+}
+
+.ham-burger.active .bar-top {
+  transform: translate(10%, 2%) rotate(-315deg);
+  top: 25px;
+}
+
+.ham-burger.active .bar-center {
+  opacity: 0;
+}
+
+.ham-burger.active .bar-bottom {
+  transform: translate(13%, 80%) rotate(-225deg);
+  top: 20px;
 }
 
 .bar-center {
@@ -720,7 +737,7 @@ header {
 }
 
 .content-header {
-  width: 60%;
+  width: 51%;
   text-align: center;
 }
 
@@ -735,6 +752,7 @@ header {
   line-height: 39.626px;
   color: #717d7d;
   margin-bottom: 56px;
+  line-height: 39.626px;
 }
 
 
@@ -1274,7 +1292,13 @@ footer {
   color: #fff;
 }
 
-
+.copyright {
+  background-color: var(--secondary-color);
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+  color: #fff;
+}
 
 
 
