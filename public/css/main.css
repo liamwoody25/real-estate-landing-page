@@ -662,7 +662,7 @@ header {
 }
 
 .listing-card-2 {
-  background-image: linear-gradient(to top,rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1) ), url(/public/assets/images/listing-cards/pexels-alef-morais-336305364-35361412.jpg);  
+  background-image: url(/public/assets/images/listing-cards/pexels-alef-morais-336305364-35361412.jpg);  
   width: 461px;
   border-radius: 20px;
   background-size:cover ;
@@ -674,7 +674,7 @@ header {
 }
 
  .listing-card-3{
-  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1)) ,url(/public/assets/images/listing-cards/pexels-luchik-14686150.jpg);  
+  background-image: url(/public/assets/images/listing-cards/pexels-luchik-14686150.jpg);  
   width: 461px;
   border-radius: 20px;
   background-size:cover ;
