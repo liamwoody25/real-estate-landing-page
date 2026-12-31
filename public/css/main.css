@@ -650,7 +650,6 @@ header {
 
 
 .listing-card {
-  background-image: url(/public/assets/images/listing-cards/pexels-artbovich-7598378.jpg);
   width: 461px;
   border-radius: 20px;
   background-size:cover ;
@@ -731,7 +730,7 @@ header {
 }
 
 
-.listing-card > img {
+.listing-image {
   width: 461px;
   object-fit: cover;
   height: 558px;
